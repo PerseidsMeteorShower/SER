@@ -1,0 +1,20 @@
+[
+  "protein-protein interaction",
+  "is a carrier protein for",
+  "is an enzyme for",
+  "is a molecular target of",
+  "is a transporter protein for",
+  "is contraindicated for",
+  "is indicated for treating",
+  "has off-label use for",
+  "has synergistic interaction with",
+  "associated with",
+  "parent-child concepts",
+  "is absent in phenotype",
+  "is present in phenotype",
+  "has side effect of",
+  "interacts with",
+  "linked to",
+  "has expression present in",
+  "has expression absent in"
+]

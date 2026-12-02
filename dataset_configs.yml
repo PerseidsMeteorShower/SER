@@ -1,0 +1,90 @@
+mmlu:
+  file_type: local_benchmark
+  path: datasets/benchmark.json
+  dataset: mmlu
+  parsers: {}
+
+medqa:
+  file_type: local_benchmark
+  path: datasets/benchmark.json
+  dataset: medqa
+  parsers: {}
+
+pubmedqa:
+  file_type: local_benchmark
+  path: datasets/benchmark.json
+  dataset: pubmedqa
+  parsers: {}
+
+bioasq:
+  file_type: local_benchmark
+  path: datasets/benchmark.json
+  dataset: bioasq
+  parsers: {}
+
+MedDDx-Basic:
+  file_type: local_medddx
+  path: datasets/MedDDx.json
+  dataset: MedDDx-Basic
+  parsers: {}
+
+MedDDx-Intermediate:
+  file_type: local_medddx
+  path: datasets/MedDDx.json
+  dataset: MedDDx-Intermediate
+  parsers: {}
+
+MedDDx-Expert:
+  file_type: local_medddx
+  path: datasets/MedDDx.json
+  dataset: MedDDx-Expert
+  parsers: {}
+
+
+finetune-medqa:
+  file_type: json
+  path: datasets/finetune/medqa.jsonl
+  parsers:
+    question: [{key: question, prefix: "", suffix: ""}]
+    answer: medqa_answer_parser
+    comparison: []
+    options: medqa_option_parser
+
+finetune-medmcqa:
+  file_type: parquet
+  path: datasets/finetune/medmcqa.parquet
+  parsers:
+    question: [{key: question, prefix: "", suffix: ""}] 
+    answer: medmcqa_answer_parser
+    comparison: []
+    options: medmcqa_option_parser
+
+finetune-MedXpertQA:
+  file_type: json
+  path: datasets/finetune/MedXpertQA.jsonl
+  parsers:
+    question: [{key: question, prefix: "", suffix: ""}] 
+    answer: medxpertqa_answer_parser
+    comparison: []
+    options: []
+
+finetune-pubmedqa:
+  file_type: json
+  path: datasets/finetune/pubmedqa.jsonl
+  parsers:
+    question: [{key: question, prefix: "", suffix: ""}]
+    answer: medqa_answer_parser
+    comparison: []
+    options: medqa_option_parser
+
+finetune-bioasq:
+  file_type: json
+  path: datasets/finetune/bioasq.jsonl
+  parsers:
+    question: [{key: question, prefix: "", suffix: ""}]
+    answer: medqa_answer_parser
+    comparison: []
+    options: medqa_option_parser
+
+
+

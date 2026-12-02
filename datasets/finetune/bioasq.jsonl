@@ -1,0 +1,925 @@
+{"question": "Is the protein Papilin secreted?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are long non coding RNAs spliced?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is RANKL secreted from the cells?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does metformin interfere thyroxine absorption?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Has Denosumab (Prolia) been approved by FDA?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is the monoclonal antibody Trastuzumab (Herceptin) of potential use in the treatment of prostate cancer?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are transcription and splicing connected?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is Alu hypomethylation associated with breast cancer?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Proteomic analyses need prior knowledge of the organism complete genome. Is the complete genome of the bacteria of the genus Arthrobacter available?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Do mutations of AKT1 occur in meningiomas?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does physical activity influence gut hormones?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is irritable bowel syndrome more common in women with endometriosis?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does BNP increase after intensive exercise in athletes?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are there web based self management strategies for chronic pain ?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is Weaver syndrome similar to Sotos?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are ultraconserved elements often transcribed?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is peripheral neuroepithelioma related to Ewing sarcoma?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is c-met involved in the activation of the Akt pathway?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is pregnancy an additional risk during during H1N1 infection?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are long non coding RNAs as conserved in sequence as protein coding genes?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is TENS machine effective in pain?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is there any algorithm for enhancer identification from chromatin state?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are transcribed ultraconserved regions involved in cancer?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Do patients with Pendred syndrome present congenital deafness?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is CD56 useful in Ewing sarcoma prognosis?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are there any urine biomarkers for chronic kidney disease?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is valproic acid effective for glioblastoma treatment?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Can Levoxyl (levothyroxine sodium) cause insomnia?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is fatigue prevalent in patients receiving treatment for glioblastoma?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Have Quantitative Trait Loci affecting splicing (splicing QTLs) been linked to disease?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does the CTCF protein co-localize with cohesin?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are stress granules involved in the pathogenesis of Amyotrophic Lateral Sclerosis?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does TGF-beta play a role in cardiac regeneration after myocardial infarction?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is DITPA a thyroid hormone analog utilized in experimental and clinical studies", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is MammaPrint cleared by the United States Food and Drug Administration?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is amantadine effective for treatment of disorders conciousness?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is GAGA associated with nucleosome-free regions (NFR)?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is amiodarone a class I anti-arrhythmic drug?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is SLC22A3 expressed in the brain?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Has the protein TIEG1 been associated with apoptosis?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is PTEN involved in follicular thyroid carcinoma?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does strenuous physical activity affect thyroid hormone metabolism?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is the gene MAOA epigenetically modified by methylation?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is glycyl-tRNA synthetase gene involved in the development of Charcot-Marie-Tooth disease?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is there any software for automated analysis of FISH images?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is there an increased risk for cancer in Dyskeratosis Congenita?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does MicroRNA-21 (miR-21) contribute to cardiovascular disease?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are there any statistical methods for normalizing and identifying differential regions in histone modification ChIP-seq data?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is CD84 genetically associated with arthritis?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are there any specific antidotes for rivaroxaban?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is cytisine superior to nicotine replacement therapy for smoking cessation?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is the abnormal dosage of ultraconserved elements disfavored in cancer cells?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Does thyroid hormone regulate calcium transient in the myocardium?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are proteasome inhibitors good candidates for treatment of leukemia and solid tumors?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is there any link between CTF4 and CTF18 during sister chromatid cohesion?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are thyroid hormone receptor alpha1 mutations implicated in thyroid hormone resistance syndrome?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does administration of triiodothyronine improve outcome following coronary artery bypass grafting?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is long QT syndrome a cause for sudden cardiac death in athletes?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is protein M3/6 a dual specificity phosphatase?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are there focused databases from which you can retrieve gene expression data on renal disease?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are there any DNMT3 proteins present in plants?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Has vitamin D has been shown to reduce incidence of falls in older people in clinical trials?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Has depression been shown to be a predictor of frailty?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is there any association between Jarid2 and miR-155 in Th17 cells?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is it safe to take isotretinoin during pregnancy?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Can DNA intercalators function as topoisomerase inhibitors?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Do orphan and gene related CpG islands follow power-law-like distributions?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Can valproic acid act as an activator of AMPK?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is the Drosophila Translational Control Element (TCE) involved in spermatogenesis?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is low T3 syndrome a prognostic marker in patients with renal insufficiency?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does burning mouth syndrome preferentially affect post-mepopausal women?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Can life style changes reduce oxidative stress", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is oxidative stress affected by FOXO expression?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is the Dictyostelium discoideum proteome known?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is single-cell analysis (SCA) possible in proteomics?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is shotgun lipidomics the direct infusion of a lipid sample into a mass spectrometer?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is apixaban effective for treatment of acute venous thromboembolism?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is the tricarboxylic acid (TCA) cycle affected in inflammation?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are reduced-nicotine cigarettes effective for smoking cessation?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is the Wnt protein modified by notum?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is ospemifene effective for treatment of dyspareunia?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is pregabalin effective for treatment of patients with restless leg syndrome?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Can zinc finger nucleases be used to combat disease?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is RET the major gene involved in Hirschsprung disease?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "is intense physical activity associated with longevity ?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are cyclophilins proteins that bind to prolines?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Can a given genotype exhibit opposite fitness effects (beneficial and detrimental) within the same environment?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Has the protein SETMAR (Metnase) a transposase domain?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is alternative splicing of apoptotic genes playing a role in the response to DNA or mitochondrial damage?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is nucleosome eviction ATP-dependent?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is TREM2 associated with Alzheimer's disease in humans?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Have mutations in the Polycomb group been found in human diseases?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is microRNA(miRNA) 29 involved in post-ischemic cardiac remodeling?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is exonuclease Xrn1 a component of the P-bodies?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Can sorafenib activate AMPK?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is exome sequencing efficient for the detection of germline mutations?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is it feasible to determine the complete proteome of yeast?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are circRNAs associated with diseases and traits?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Could the Menzerath-Altmann law be proved mathematically trivial in genomes?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are there studies representing the involvement of Notch mutations in neurodegenerative diseases such as Down syndrome, Pick's and Prion's disease, and cadasil syndrome?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are there any functional differences between Mfd and its human Cocaine syndrome protein B (CSB) homolog?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is the yeast Μac1 transcription factor induced upon copper deficiency?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Have thyronamines effects on fat tissue?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is there a package in R/bioconductor for classification of alternative splicing?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is alemtuzumab effective for remission induction in patients diagnosed with T-cell prolymphocytic leukemia?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is there an association between TERT promoter mutation and survival of glioblastoma patients?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is bapineuzumab effective for treatment of patients with Alzheimer's disease?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is intense physical activity associated with longevity?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is desmin an intermediate filament protein involved in Dilated Cardiomyopathy (DCM)?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is lambrolizumab effective for treatment of patients with melanoma ?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is cadasil syndrome a hereditary disease?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is nintedanib effective for Idiopathic Pulmonary Fibrosis?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is pesticide exposure associated with polyneuropathy?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is there an association between borna virus and brain tumor?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Does PU.1 (SPI1) affect NF-kB binding?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does the majority of the mitochondrial genomes abide to the second parity rule (PR2)?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is there an association between bruxism and reflux?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is paroxetine effective for treatment of premenstrual dysphoric disorder?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is endostatin a proangiogenic factor?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Can botulism poisoning of a pregnant woman harm her fetus?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Does a linker histone exist in the yeast genome?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Can protein coding exons originate from ALU sequences?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is there evidence that tomato juice lowers cholesterol levels?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are there transposon-free regions in mammalian genomes?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are messenger RNA molecules epigenetically methylated?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Have gnotobiotic animal models been used for the study of bowel disease?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is invasion and metastasis one of the hallmarks of cancer?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is it possible to detect survivin protein expression in normal human adult tissues?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is progesterone effective for treatment of patients with traumatic brain injury based on clinical trial data?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is there a role for the cylindromatosis tumor suppressor (CYLD) in lung cancer?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Can we detect DNA strand asymmetries using dinucleotide relative abundance \"genomic signatures\"?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is there any relationship between histone ubiquitylation and splicing?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Can SUMO affect calcium homeostasis?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Have mutations in the GARS gene been identified to cause Charcot-Marie-Tooth Disease Type 2D (CMT2D)?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does melanoma occur in people of African origin ?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are people with blood group O protected against severe Malaria?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is there a crystal structure of the full-length of the flaviviridae NS5(Methyltransferase - RNA depended RNA Polymerase) ?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Can venlafaxine block NET and SERT?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Can vitamin B1 deficiency cause encephalopathy?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are epigenetic modifications implicated in cardiovascular development and disease?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Can exosomes be detected in urine?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is Kanzaki disease associated with deficiency in alpha-N-acetylgalactosaminidase?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is Mycobacterium avium less susceptible to antibiotics than Mycobacterium tuberculosis?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are there conserved noncoding elements identified between genomes of human and teleosts?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does cortical spreading depression appear in ischemic penumbra following ischemic stroke?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is phospholamban a regulatory/inhibitory protein of the Ca ATPase SERCA?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is Alpers disease inherited in an autosomal recessive mode?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is vemurafenib effective for hairy-cell leukemia?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is there an association between TERT promoter mutation and survival of glioma patients?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does ziconotide bind to N-type calcium channels?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is stop codon bypass possible?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is the protein β1-integrin recycled?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are BBS mutations involved in syndromic Hirschsprung disease?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is there any software for automated analysis of immuno-histochemistry images?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is TALEN being used on stem cells?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is there an association between bruxism and reflux", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Can a peptide aptamer be used as protein inhibitor?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are integrins part of the extracellular matrix?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is Calcium homeostasis important in cardiac physiology and pathophysiology?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is the gene DUX4 epigenetically regulated in somatic cells?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Have hESC been tested for the treatment of age-related macular degeneration?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does d-tubocurarine (d-TC) induces irreversible inhibition of nicotinic acetylcholine receptor (nAChR) at the neuromuscular junction?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is zyxin a focal adhesion protein?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Could DNA (cytosine-5-)-methyltransferases serve as tumour markers?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is phospholamban phosphorylated by Protein kinase A?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are there telemedicine applications for chronic pain management?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is paramyxovirus involved in human subacute thyroiditis?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is there any link between the aurora B kinase and the polycomb protein ring1B?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is CD99 encoded by MIC2 gene?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Has the fungus Ashbya gossypii got many nuclei that share cytoplasm?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is microRNA(miRNA) 30 involved in post-ischemic cardiac remodeling?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is statin use associated with improved outcomes after aneurysmal subarachnoid hemorrhage?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does molindone affect body weight?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Could Arimidex (anastrozole) cause hot flashes?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are Alu elements transcribed?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are chromomethylases present in animal genomes?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is low T3 syndrome related with high BNP in cardiac patients?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is delayed enhancement documented in patients with non-ischemic dilated cardiomyopathy?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Has overexpression of sirtuins been reported to increase lifespan in budding yeast (Saccharomyces cerevisiae)?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is TREM2 associated with Alzheimer's disease?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does the protein mTOR regulate autophagy?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Has proteomics been used in the study of Pick's disease?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are there any urine biomarkers for bladder cancer diagnosis?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is signal transducer and activator of transcription-3 (STAT3) critical for tumor angiogenesis progression?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is sumoylation implicated in myogenesis?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is the Miller-Fisher syndrome considered to be a variant of Guillain-Barré?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is Ctf4 involved in sister chromatid cohesion establishment?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are retroviruses used for gene therapy?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Do lincRNAs play a role in human cancer?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is there a phylogenetic analysis for HIV?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are there randomised controlled trials on sevoflurane?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Can FOXOs modulate longevity?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is there an association between FGFR3 mutation and plagiocephaly?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are CD44 variants (CD44v) associated with poor prognosis of metastasis?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is Bladder training an effective method to treat urge incontinence ?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Do proton pump inhibitors affect thyroxine absorption?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is PER3 required for CHK2 activation in human cells?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are there any clinical trials of the effect of evening primrose oil on postmenopausal symptoms ?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is acid alpha-glucosidase the enzyme that causes Pompe disease when mutant?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is the optogenetics tool ChR2 light-sensitive?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is the Prostate- Specific Antigen (PSA) test relevant only for prostate cancer?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is autism one of the characteristics of Moebius syndrome?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is Sarcolipin a regulatory/inhibitory protein of the Calcium ATPase SERCA?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is the circadian clock involved in ribosome biogenesis?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Can mutations in Calmodulin cause ventricular fibrillation?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is rivaroxaban metabolized in kidneys?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is Hirschsprung disease one of the characteristics of the Mowat-Wilson syndrome?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is PLK2 involved in alpha-synuclein phosphorylation in the nervous system?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is insulin-like growth factor-I (IGF-I) able to affect tendon protein synthesis in classic Ehlers-Danlos syndrome patients?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does GC content vary markedly within a given isochore?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is tubulin acetylation involved in cell motility?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Can PLN mutations lead to dilated cardiomyopathy?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is corpus callosum involved in the Mowat–Wilson syndrome?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Can NXY-059 be used for treatment of acute ischemic stroke patients?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is flibanserin effetive for Hypoactive Sexual Desire Disorder?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is recommended the use of perioperative treatment with thyroid hormone therapy in patients undergoing coronary artery bypass grafting?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is protein CXCR4 used as a prognostic marker of cancer?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is transcapillary albumin escape altered in diabetic patients?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are conserved noncoding elements associated with developmental genes?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is myasthenia gravis associated with osteoporosis?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does a selective sweep increase genetic variation?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is indicated the use of antioxidant supplements in patients at risk for coronary artery disease?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is there evidence to suggest that triiodothyronine has neuroprotective properties in traumatic brain injury?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is Lysine-specific demethylase 1 (LSD1) a critical regulator of hematopoiesis?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is K-63 linked protein ubiquitination related to proteasomal degradation?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Could transcription factors act as cell-cell signalling molecules?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "is pharmacological treatment of subclinical hypothyroidism effective in reducing cardiovascular events?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Could Catecholaminergic Polymorphic Ventricular Tachycardia (CPVT) cause sudden cardiac death?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are histone deacetylase (HDAC) inhibitors good candidates to control metastasis of solid tumors?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is muscle lim protein (MLP) involved in cardiomyopathies?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Have 5q35 microdeletions been implicated in Sotos syndrome development?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is metabolic syndrome related with cardiovascular disease?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is there any functional association during viral replication between flaviviridae viral RNA depended RNA polymerase and viral helicase?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are defects in recombination repair involved in carcinogenesis?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are seizures among the neurological symptoms of incontinentia pigmenti?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is there a genome-wide technique for the detection of R-loop formation?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Can bioprinting use human cells?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is transcription-associated mutagenesis (TAM) related to gene expression levels?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is there a pharmacogenetic test for trastuzumab?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Do carmustine wafers improve survival of glioblastoma patients?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is Dicer part of the RISC loading complex?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is hypersensitivity to DNA crosslinking agents a hallmark of Fanconi anemia?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Have C12orf65 mutations been associated with axonal neuropathy and optic atrophy?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are psammoma bodies characteristic to meningiomas?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is cystatin C or cystatin 3 used as a biomarker of kidney function?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Can fetal aneuploidy be detected with non-invasive prenatal testing?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is dichlorphenamide effective for periodic paralysis?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is nivolumab used for treatment of Non–Small-Cell Lung Cancer?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does thyroid hormone receptor beta1 affect insulin secretion?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Does replication timing affect the rate of somatic mutations?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is NOD1 activated in inflammation?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does the histidine-rich Ca-binding protein (HRC) interact with triadin?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does magnesium sulfate improve outcomes of subarachnoid hemorrhage patients?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Are there plasma membrane receptors for thyroid hormones?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does Rad9 interact with Aft1 in S.cerevisiae?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are there any desmins present in plants?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Are viruses involved in the etiology of human subacute thyroiditis?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is miR-126 involved in heart failure?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does resveratrol reduce cardiac remodeling?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is oxalate renal excretion increased after bariatric surgery?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is there a role for transcription factories in genome organization?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is the length of the poly(A) tail involved in human disease?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are patients with marfan syndrome at increased risk of arrhythmias?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Do selenoproteins and selenium play a role in prostate cancer prevention?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Has protein citrullination been implicated in rheumatoid arthritis?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Do R-loops tend to form at sites of DNA replication?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is selenium deficiency involved in autoimmune thyroid disease?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is it safe to use Abatacept during pregnancy?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is STAT3 involved in EIF2AK2-dependent suppression of autophagy?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are CTCF and BORIS involved in genome regulation and cancer?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are Sidekick proteins members of the immunoglobulin superfamily?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is there a relationship between junctin and ryanodine receptors?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Have mutations in the ZEB2 gene been found in any human syndrome?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is JTV519 (K201) a potential drug for the prevention of arrhythmias?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are the Fanconi anemia genes a part of the same signalling pathway?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are there clinical trials using stem cells for the treatment of cardiac disease?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is DNA methylation an epigenetic modification of chromatin related to gene expression?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is Growth factor independence 1b (GFI1B) important for hematopoiesis?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Has Revlimid been approved by the US Food and Drug Administration?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Has single guide RNA been used on human cells?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is Fibroblast Growth Factor 23 a phosphaturic hormone?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is amoxicillin used for treatment of malnutrition in children?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is it possible to purify pseudopodia to be used for proteomic analysis?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is farnesoid X receptor (FXR) a nuclear receptor?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are DNA helicases involved in progeroid syndromes?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is there association of matrix metalloproteinases with behaviour of pituitary adenomas?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is Vitamin D deficiency in pregnant women associated with gestational diabetes?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does Chromatin Immunoprecipitation (ChIP) show a bias for highly expressed loci?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is clathrin involved in E-cadherin endocytosis?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is Propofol used for short-term sedation?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does splicing occur co-transcriptionally?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are there clinical trials on stem cells in multiple sclerosis", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are piRNAs involved in gene silencing?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Can RG7112 inhibit MDM2?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are there any specific antidotes for dabigatran?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Are there any Decision support systems for chronic pain management ?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does amiodarone affect thyroid hormone receptors in the myocardium?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does thyroid hormone affect cardiac remodeling?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are there any HCV replication inhibitors available?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is cocaine use associated with increased risk for intracerebral hemorrhage?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is miR-21 related to carcinogenesis?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are thyroid hormone receptor alpha1 mutations implicated in thyroid hormone resistance syndrome?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is PLK2 involved in alpha-synuclein phosphorylation in Parkinson disease?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is there evidence for somatic mosaicism in Tuberous Sclerosis?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does smoking increase risk for glioblastoma?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is Wnt16b secreted in response to chemotherapy?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Do DNA double-strand breaks play a causal role in carcinogenesis?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Do conserved noncoding elements co-occur with matrix-attachment regions?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are Drosophila ultraconserved elements candidate ncRNAs?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does surgery for ovarian endometriomas improve fertility?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are ACTA1 (alpha actin) and NEB (nebulin) genes related to nemaline myopathy?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Could RG7112 be used as cancer therapy?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does thyroid hormone affect cardiac remodeling ?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is armodafinil used for treatment of insomnia?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Are there currently applications of deep learning in genomics?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are CpG islands located close to housekeeping genes?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is COL5A2 gene associated to ischemic heart disease?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Have microRNAs been implicated in pharmacogenomics?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is nicotinamide effective for skin cancer prevention?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Do Parkinson's disease patients experience stridor?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is there an association between serum interleukin-6 concentrations and outcomes of stroke patients?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Could bioprinting be used in regenerative medicine against bone disease?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is macroautophagy a selective degradation process?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is there any link between conserved noncoding elements and alternative splicing in vertebrates?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is muscle regeneration possible in mdx mice with the use of induced mesenchymal stem cells?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is the SDHAF2 gene encoding a protein necessary for flavination of SDHA?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is zolpidem an antibiotic?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Can desvenlafaxine be used at a dose of 50mg/day?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Can ferric carboxymaltose be used to treat anemia in inflammatory bowel disease patients?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is there any association of the chromosomal region harboring the gene ITIH3 with schizophrenia?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is the regulation of Vsr endonuclease independent of the growth phase of bacteria?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Are there interactomes available for POU5F1 and SOX2?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is Rheumatoid Arthritis related to myopathy?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is EZH2 associated with prostate cancer?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is there any cross-talk between the Wnt and the Akt pathways?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Has the protein GFP been used in transgenesis for live protein imaging?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is the Snord116 cluster associated with the Prader-Willi syndrome?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is poly (ADP- ribosylation) involved in transcriptional control?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is nimodipine recommended for prevention of vasospasm in aneurysmal subarachnoid hemorrhage patients?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is lenvatinib effective for thyroid cancer?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Was tamoxifen tested for treatment of glioma patients?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are there any animal models for Niemann-Pick C1 disease?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does HER2 under-expression lead to favorable response to trastuzumab?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Can administration of the thyrotropin releasing hormone reduce fatigue in cancer patients?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is curcumin a phytochemical?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is Fanconi anemia presented as a genetically and clinically heterogeneous disease entity?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is there evidence for de novo genesis of enhancers in vertebrates?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is TNNI3K a cardiac-specific protein?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is factor XI deficient in Hemophilia C?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are EDNRB mutations involved in the development of Hirschsprung disease?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Can the apoptosis regulator BAX trigger the release of cytochrome c?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are optogenetics tools used in the study and treatment of epilepsy?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is micro RNA 1 (miR-1) implicated in cardiac arrhythmias?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are there Conserved Noncoding Elements (CNEs) in invertebrate genomes?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does thyroid hormone signaling affect microRNAs expression in the heart?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Do all archaea possess multiple origins of DNA replication?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is p100 the precursor protein molecule of the NF-kappaB transcription factor subunit p50?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is there a difference in the rate between gene fusion and gene fission?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Can cognitive behavioral therapy improve fatigue in cancer patients?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is protein Fbw7 a SCF type of E3 ubiquitin ligase?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is there increased incidence of incontinence in athletes?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are there enhancer RNAs (eRNAs)?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are conserved noncoding elements associated with the evolution of animal body plans?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are DNA methylation maps applicable to the diagnosis of non-small-cell lung carcinomas?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is the protein product of the cylindromatosis gene (CYLD) a deubiquitinating enzyme?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Has the presence of delayed enhancement been documented in athletes performing strenuous exercise?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is triadin involved in cardiac function?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is Mammaprint approved by the United States Food and Drug Administration?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is HER2 active only when it dimerizes?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are microRNA (miR) regulated through DNA methylation of their promoters?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are nucleosomes positioned at DNA replication origins?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Does nimotuzumab improve survival of glioblastoma patients?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is there a relation between ANP and transcapillary albumin escape?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Can chronological age be predicted by measuring telomere length?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is there an association between c-reactive protein concentrations and outcomes of subarachnoid hemorrhage patients?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Can RNASeq be used for the analysis of nascent transcripts?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Do RNA:DNA hybrids preferentially form in high or low GC regions?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are shadow enhancers associated with development?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does prudent diet reduce cardiovascular risk?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is Crohn's disease (CD) linked to the consumption of refrigerated food?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are there Conserved Noncoding Elements (CNEs) in plant genomes?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Can tetracycline affect tooth formation?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Could Catecholaminergic Polymorphic Ventricular Tachycardia (CPVT) cause sudden cardiac death?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does Apolipoprotein E (ApoE) have anti-inflammatory activity?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is the ACE inhibitor indicated for lung cancer treatment?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Are genes symmetrically distributed between leading and lagging DNA strand in bacteria?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is c-myc subject to regulation by the circadian clock?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "is there an increase in ultrasound comets after intense exercise?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Can cffDNA be used for non-invasive testing?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is the UGT1A1*28 polymorphism associated with irinotecan response in Caucasians?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Do U6-associated proteins Lsm4 and Lsm6 interact with SMN?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does MVIIA and MVIIC bind to the same calcium channel?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is arimoclomol a co-inducer of the heat shock response?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Has silicon been used in treatment of incontinence ?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does the 3D structure of the genome remain stable during cell differentiation?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Does dronedarone affect T3 and T4 levels?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Does triiodothyronine (T3) has cardiac angiogenic effects?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is the HRC Ser96Ala variant associated with sudden cardiac death in patients with dilated cardiomyopathy?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are BRAF mutations common in melanoma?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is it possible to determine the proteome of a formalin fixed and paraffin embedded (FFPE) tissue?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is aganglionic megacolon a feature of Down syndrome?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does HuR protein regulate the splicing process?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is Titin the largest single protein molecule found in Nature?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Can clonidine be used to reduce agitation in children.", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does ventriculoperitoneal shunt improve normal pressure hydrocephalus?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does Serca2a bind PLN in the heart?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is there any role for long noncoding RNAs in adipogenesis?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is there any research that relates the function of Notch Signaling with Alzheimer Disease?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Was modafinil tested for schizophrenia treatment?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is depression associated with poor prognosis of brain tumor patients?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Have germline variants been associated to colorectal cancer?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Can Alzheimer's disease related miRNAs be detected in patients' blood?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is it possible to visualize subtahalamic nucleus by using transcranial ultrasound?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Do thyroid hormone receptors change after brain injury?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is gastro esophageal reflux related to burning mouth syndrome?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is thrombophilia related to increased risk of miscarriage?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does nifedipine inhibit L-type calcium channels?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is there any data to suggest that TRH (thyrotropin releasing hormone) administration can improve symptom severity of amyotrophic lateral sclerosis patients?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Can siRNA affect response to afatinib treatment?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is there an association between presenteeism and depression?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does triiodothyronine stimulate red blood cell sodium potassium pump?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is selumetinib effective in thyroid cancer?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are immune cells affected in Amyotrophic Lateral Sclerosis?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are OATP1B1 and OATP1B3 associated with bilirubin transport?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is thyroid hormone therapy indicated in patients with heart failure?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is there a mouse model for Fanconi anemia?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Could Hyperthermic intraperitoneal chemotherapy (HIPEC) be effective for the treatment of recurrent ovarian cancer?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is Rac1 involved in cancer cell invasion?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is the gene SLC6A2 associated with orthostatic intolerance?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is macitentan an ET agonist?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Can we use platelet biomarkers to study Alzheimer's disease?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is CHEK2 involved in cell cycle control?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are the proteins Erbin (LAP2) and Merlin cooperating?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is abdominal pain a common symptom in autism?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are cyclophilins ubiquitously expressed?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are adenylyl cyclases always transmembrane proteins?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Does low T3 negatively affect prognosis of patients after cardiac surgery?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does neuroglobin has neuroprotective properties in the setting of traumatic brain injury?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does the concentration of protein HIF-1α increase after the administration of the cytoprotective prodrug\"amifostine\" (ethyol) ?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Do Conserved noncoding elements act as enhancers?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Can the iPS cell technology be used in Fanconi anemia therapy?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Can Preimplantation Genetic Diagnosis (PGD) be used for gender selection?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Has proteomics been used in the study of the dry eye syndrome?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is Tuberous Sclerosis a genetic disease?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does TRIM37 gene mutation causes Mulibrey nanism?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Have thyronamines effects on fat tissue?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is there any protein that undergoes both mono-ubiquitination and poly-ubiquitination?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are pseudogenes enriched with housekeeping protein families?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is physical performance influenced by thyroid hormone metabolism?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Do plant genomes contain CpG islands?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are high-flow nasal cannulae effective for treatment of preterm infants?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does triiodothyronine play a regulatory role in insulin secretion from pancreas?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is the Histidine-Rich Calcium Binding protein (HRC) related to arrhythmias and cardiac disease?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Can adult humans be induced to produce fetal hemoglobin?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is Turcot syndrome associated with glioblastoma?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is Calcium/Calmodulin dependent protein kinase II (CaMKII) involved in cardiac arrhythmias and heart failure?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does SCRIB deregulation promote cancer?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is cardiac magnetic resonance imaging indicated in the pre-participation screening of athletes?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is imatinib an antidepressant drug?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Are ultraconserved elements depleted among copy number variants (CNVs)?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is the microRNA 132 (miR-132) involved in brain pathologies?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does cucumber lower blood sugar in diabetics?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are Notch mutations related to T-cell Acute Lymphoblastic Leukemia (T-ALL)?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is the protein FAK (Focal Adhesion Kinase) phosphorylated?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does ghrelin play a role in ischemic stroke?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is LPS a microbial product?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Has field-programmable gate array (FPGA) technology been used to solve sequence alignment problems?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is Achondroplasia associated with hearing loss?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is the JNK pathway activated during liver regeneration?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is STAT3 transcription factor regulated by mTORC1?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is calcium overload involved in the development of diabetic cardiomyopathy?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is RIP1 (RIP-1) part of the necrosome?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is the protein KCNQ2 associated with idiopathic epilepsy?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Can RNAPolII function as an RNA-dependent RNA-polymerase?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does the Oncotype DX test work with paraffin embedded tissues?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is the PTPN22 gene a biomarker for Rheumatoid Arthritis?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is marijuana use associated with increased risk for stroke?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does fibronectin constitute a serum biomarker for Duchenne muscular dystrophy?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are mutations in the STXBP1 gene associated with epilepsy?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is mitofusin 2 a receptor for parkin?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is there a relationship between thyroid hormone altered metabolism and coronary artery disease?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are microtubules marked by glutamylation?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is synapsin a phosphoprotein?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is Thalidomide currently a marketed drug?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Could BRCA gene test used for breast and ovarian cancer risk?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Has Glucose-6-phosphate dehydrogenase (G6PD) deficiency an X-linked inheritance?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is the toxin produced by Clostridium botulinum always deadly?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is ocrelizumab effective for treatment of multiple sclerosis?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is there a role of regorafenib for sarcoma treatment?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is exon skipping correlated with exon circularization?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is NADPH oxidase 5 expressed in rodents?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Does Vitamin D induce autophagy?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is RASA2 involved in melanoma?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is SUMOylation a post-translational modification in eukaryotes?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is Annexin V an apoptotic marker?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is the protein lefty an inhibitor of nodal?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is Migalastat used for treatment of Fabry Disease?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Do statins cause diabetes?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are deletions of chromosomal regulatory boundaries associated with congenital disease?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Can the Micro-C XL method achieve mononucleosome resolution?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Can Diabetes be caused by a defect in a potassium chanel?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is rucaparib used for ovarian cancer treatment?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Could hypophosphatemic rickets cause craniosynostosis?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is vortioxetine effective for treatment of depression?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Can beans induce apoptosis?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is treatment resistant depression related to vitamin B9?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is adalimumab effective for hidradenitis suppurativa?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Can NEECHAM Confusion Scale be used for evaluation of postoperative delirium?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is there an association between Muenke Syndrome and FGFR3 gene mutation?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Has small pox been eradicated from the world?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is there alternative polyadenylation during zebrafish development?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are alterations in ultraconserved elements implicated in breast cancer?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is there any tool that facilitates the functional analysis of cis-regulatory regions in zebrafish?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Has whole exome sequencing been performed in Alzheimer patients?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is Stat4 a transcription factor?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Have the promoter regions of the genes implicated in Rett Syndrome been characterized with CAGE?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Has \"RNA interference\" been awarded Nobel prize?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is there any role for Pds5b in cohesion establishment?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Could plasmepsins be used as targets for developing anti-malaria drugs?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is avanafil indicated for treatment of erectile dysfunction?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is there a role for gamma knife in treatment of Obsessive-Compulsive Disorder?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Can NADPH oxidase be inhibited by apocynin and diphenylene iodonium?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does NADPH oxidase 5 require any subunit for function?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is NSD-1015 an inhibitor of Aromatic L-Amino Acid Decarboxylase?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is pseudouridine a RNA modification?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Do IEG create a ripple effect of transcription?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Do T-Cells regulate neuropathic pain?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Can telomere length shortening be reversed by telomerase?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is ABCE1 involved in ribosomal recycling?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does oculocutaneous albinism show an autosomal recessive inheritance?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are Ultra-conserved elements (UCEs) enriched in segmental duplications?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Do normal cells express the protein TERT?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is there any involvement of the long non-coding RNA Gomafu in schizophrenia?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is butterfly rash a symptom of Systemic lupus erythematosus?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is infertility characteristic of individuals with Fanconi anemia?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is golimumab effective for ulcerative colitis?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does mTOR regulate the translation of MAPKAPK2?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Do histone variant mH2A (macro-H2A) levels decrease upon differentiation?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Could divalent metal transporter 1 deficiency lead to anemia?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does the hERG gene code for a protein which is part of a sodium channel?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is lenvatinib effective for renal cell carcinoma?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does HuR bind to the untranslated regions (UTRs) of mRNAs?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is H4K20 methylation associated with DNA replication?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does CRISPR inversion of CTCF sites alter genome topology?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is there a role of proton beam therapy in medulloblastoma treatment?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are there canonical marks of active chromatin in developmentally regulated genes?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Are there methods for generating highly multiplexed ChIP-seq libraries?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is Doxorubicin cardiotoxic?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is the mouse Sry gene locus free of repetitive sequences?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is Meis1 implicated in microphthalmia?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Can Pentraxin 3 predict outcomes of sepsis?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is ocular melanosis a risk factor for uveal melanoma?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is siltuximab effective for Castleman disease?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is the enzyme EPRS phosphorylated?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is there a relationship between B cells and Multiple Sclerosis?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does Yersinia pestis causes a respiratory infection?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are the genes for marneral biosynthesis scattered in the genome of A. thaliana?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is Dupilumab used for treatment of atopic dermatitis?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does Jarid2 play a role in early embryo development?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is PUVA therapy indicated for eczema treatment?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Do brown fat cells produce heat?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is Melioidosis caused by the bacterium Burkholderia pseudomallei?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Can glyburide reduce cerebral edema?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Has the gorilla genome been determined?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is vemurafenib used for thyroid cancer?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are mutations in the C9orf72 gene associated with macular degeneration?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is the number of described human nuclear mutations less than 50000?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is Musclin a secretory peptide?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are cutaneous porphyrias inherited with a recessive pattern?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Can methylenetetrahydrofolate reductase (MTHFR) gene mutations cause homocystinuria?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Can valproic acid prolong survival of glioblastoma patients?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is Cryptococcus neoformans a frequent cause of isolated skin infections in immunocompromised individuals", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is Obeticholic Acid used for treatment of Primary Biliary Cholangitis?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does the word ovine refers to goats?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Does GATA-1 regulate ribosomal protein genes?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does the TOP2B/TOP2A expression ratio affect the response to AML chemotherapy?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is Lennox-Gastaut Syndrome usually diagnosed in older adults?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is Beta-Thalassemia is associated with a mutation or deletion of the gene that codes for alpha globin?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is diphosphatidylglycerol (cardiolipin) a phospholipid of the mitochondrial membranes?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Have studies shown that there is no link between DNA methylation patterns and Post Traumatic Stress Disorder?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is POLD3 essential for mouse development?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are hepadnaviral minichromosomes free of nucleosomes?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is Cri Du Chat associated with an expansion of a repeat with in the gene found on chromosome 5?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is it feasible to obtain DNA read lengths that exceed 30 Kb?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is osteocrin expressed exclusively in the bone?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Are alterations in ultraconserved elements associated with colorectal adenocarcinoma?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is apremilast effective for psoriasis?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is skin color affected by variations of the SLC24A5 gene?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Do circRNAs remain untranslated?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is autophagy the process where bacteria ingest viral particles?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is intraoperative radiotherapy used for treatment of glioblastoma?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is tirilazad effective for treatment of aneurysmal subarachnoid haemorrhage?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is dexamethasone recommended for treatment of intracerebral hemorrhage?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is airplane stroke syndrome a common disease.", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is hydroxyurea usually used to treated infectious disease?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Can acupuncture cause spinal epidural hematoma?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is edema a symptom of nephrotic syndrome?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is there an association between Histone H3.3 mutations and glioma?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is Pfh1 a component of the replisome?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Does the Abelson-related gene (ARG) gene encode for a serine kinase?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is Prochlorococcus the most abundant photosynthetic organism?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is dupilumab an antibody targeting the IL-1 receptor?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Does the histone chaperone ASF1 interact with histones H1/H2?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is Hepatic mesenchymal hamartoma usually a malignant tumor?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Are selenium supplements recommended for prostate cancer prevention?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is there any involvement of L1 retrotransposition in the Rett syndrome?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is Downs syndrome associated with decreased risk of leukemia?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Does PCSK9 (Proprotein convertase subtilisin/kexin type 9) binds with HDL-receptor (HDL-R)?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is apremilast effective for psoriatic arthritis?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is there any role of TBR1 in autism?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is sonidegib effective for basal cell carcinoma?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does RNA polymerase II have RNA cleavage activity?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is there a sequence bias in MNase digestion patterns?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is NEMO a zinc finger protein?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does TFIIS affect nucleosome positioning?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is tretinoin effective for photoaging?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does TUC.338 inhibit colorectal cancer?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Has ruxolitinib received FDA approval?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is scuba diving safe during pregnancy?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Does deflazacort have more side effects than prednisone?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Does echinacea increase anaphylaxis risk?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are neurexins localized at pre-synapses?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is there any role of 5hmC in T-cell development and differentiation?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are there ultraconserved genomic regions in the budding yeast?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is davunetide being considered for the treatment of progressive supranuclear palsy?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is autophagy modulated in a circadian fashion?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is Drk essential for anesthesia-resistant memory (ARM) in Drosophila?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are TAD boundaries in Drosophila depleted in highly-expressed genes?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is there increased recombination rate in human regulatory domains?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is enzastaurin effective treatment of glioblastoma?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is dasatinib effective for treatment of glioblastoma?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Has IVIG been tested in clinical trials for the treatment of Alzheimer's disease?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does a tonsillectomy affect the patient's voice?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Do cephalopods use RNA editing less frequently than other species?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is there an RNAi drug being developed to treat amyloidosis?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is there an association between carcinoid syndrome and mitral valve disease?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are there RNAi approaches considered for the treatment of kidney injury?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is propranolol used for treatment of infantile hemangioma?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Can the CEP290 gene mutations be targeted by AAV-mediated gene therapy?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Are mutations in the nf1 gene associated with memory?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is ACI-35 a passive vaccine?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is DNA methylation correlated with nucleosome occupancy?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does DDX54 play a role in DNA damage response?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Do bacteria from the genus Morexella cause respiratory infections?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Do chromatin features predict genes associated with eQTLs?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is Kummell’s disease an avascular necrosis of the vertebral body?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are Conserved Nonexonic Elements (CNEEs) important in phylogenomics research?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Can the yeast protein Abf1 act as insulator?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is there any linear-time and linear-space algorithm for the computation of avoided words in biological sequences?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is a CpG island methylator phenotype involved in ependymomas?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are loop domains preserved upon cohesin loss?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is Loss of function one of the cardinal signs of inflammation?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does the association of PARP1 and CTCF follow a circadian rhythm?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does erythromycin increase risk of hypertrophic pyloric stenosis?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Has the proteome of mice hippocampus been analysed?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Was saracatinib being considered as a treatment for Alzheimer's disease in November 2017?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are mouse chromosomes acrocentric?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is overproduction of transthyretin is associated with amyloidosis associated neuropathy?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "SGOT is an abbreviation for an enzyme other wise known as alanine amino transferase, yes or no?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is patisiran currently (November 2017) in clinical phase II trials?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is Solanezumab effective for Alzheimer's Disease?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Are organisms in the genus Morexella associated with sepsis?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are there mammalian promoters with distal enhancer functions?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is autosomal dominant inheritanced form of Osteogenesis imperfecta caused by mutations in the genes associated with collagen production?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is Apremilast effective for Behcet’s syndrome?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are splicing speckles associated with transcription?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Does Enzastaurin improve survival of glioblastoma patients?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is Tofacitinib effective for Ulcerative Colitis?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is CREB a key memory protein?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is cilengitide effective for treatment of glioblastoma?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Can multiple myeloma patients develop hyperviscosity syndrome?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does the human lncRNA LINC-PINT promote tumorigenesis?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is LDB1-mediated enhancer looping dependent on cohesin?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is there any link between ERCC1-XPF and cohesin?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does Evolocumab improve cognitive function?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Can radius fracture cause carpal tunnel syndrome?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Can Logic Alignment Free (LAF) be used for bacterial genomes classification?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is Marfan syndrome associated with chordal rupture?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Can canagliflozin cause euglycemic diabetic ketoacidosis?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is there an association between Klinefelter syndrome and breast cancer?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are the human bombesin receptors, GRPR and NMBR, frequently overexpressed G-protein-coupled-receptors by lung-cancers?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is vorinostat effective for glioblastoma?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is there any role of Dlx1 and Dlx2 transcription factors in cortical interneurons?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Has ATF4 transcription factor been linked to cancer and neoplastic transformation?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are patients with Sjogren syndrome at increased risk for lymphoma?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does prolactinoma increase osteoporosis risk?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Down's syndrome occurs when an individual has an extra copy or part of a copy of chromosome 21, yes or no?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is creatinine assessment included in the MELD score?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is celiac disease caused by gliadin-induced transglutaminase-2 (TG2)-dependent events ?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does wheat belongs to the genus Avena, yes or no?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Does Uc.160 promote cancer?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Can doxycycline cause photosensitivity?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are paralog genes co-regulated?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is polyadenylation a process that stabilizes a protein by adding a string of Adenosine residues to the end of the molecule?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Are stress granules membraneous?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is the consumption of chocolate associated with an increase in cardiovascular disease?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is the gene CDKN2A nevogenic?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are there ways of joint Bayesian inference of risk variants?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Has intepirdine been evaluated in clinical trials? (November 2017)", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is subacute sclerosing panencephalitis caused by the Measles vaccine?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Does armodafinil improve fatigue of glioma patients?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is pregabalin effective for sciatica?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Can gas vesicles be detected by ultrasound?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is Citrobacter rodentium pathogenic?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Can CD55 deficiency cause thrombosis?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are sleep apnea and snoring associated with cardiac arrhythmias?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are osteoclasts specialized in bone degradation?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does temsirolimus improve survival of glioblastoma patients?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Are there sex differences in the transcriptome of the mouse hippocampus?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does MC1R palmitoylation reduce pigmentation?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "A bite from the Lone Star Tick Amblyomma americanum, can cause the victim to become allergic to red meat, yes or no?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is Rucaparib effective for ovarian cancer?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does verubecestat activate BACE?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is Tocilizumab effective for Giant-Cell Arteritis?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is there a link between nuclear position and DNA repair pathway choice?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Can non ubiquitinated Tomm20 promote mitophagy?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Does SARM1 deletion cause neurodegeneration?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is DNA polymerase θ involved in DNA repair?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Can nanoparticles be used for afterglow imaging?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is there any role of interleukin-11 in cardiovascular fibrosis?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is there a disease or condition called Exploding Head Syndrome?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is Enlimomab effective for stroke treatment?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Are AAV vectors considered for the treatment of retinal dystrophies?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does International Citicoline Trial on acUte Stroke trial supports efficacy of citicoline for stroke treatment?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is human lysyl oxidase-like 2 a glycoprotein?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Can GDF15 be a biomarker for metformin treatment?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Has rituximab been considered as a treatment for chronic fatigues syndrome? (November 2017)", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does oncogene-induced DNA replication stress inhibit genomic instability?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is the petrous bone used in ancient DNA sampling?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is recursive splicing more common in short introns?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is Lysyl oxidase crosslinking collagen?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is sternotomy closure done using either a sternal ZipFix™ implant or conventional steel wire following cardiac surgery?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is transcription of eRNA bidirectional?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is the protein pelota a ribosomal rescue factor?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is CXCL7 a chemokine?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "The TRPM2 gene is associated with development of spontaneous thromboembolism?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is a mutation of the ZIKV's membrane protein prM responsible for the microcephaly in new-born infants?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is lumican a secreted protein?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is Brucella abortus the organism that causes brucillosis known to cause spontaneous abortions in humans?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is p53 a transcription factor?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is Cystatin D a biomarker?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Do stroke patients have a lower risk of Obstructive Sleep Apnea?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Should all babies diagnosed with spina bifida be operated within the first week of life?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Has MDMA(ecstasy) been successfully used to treat PTSD disorder?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Can valproate be used during pregnancy?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is measles immunisation the best public health approach to reduce incidence of measles worldwide?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are only babies and young children at risk of severe malaria in endemic areas?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "is carotenodermia caused by an excess of lycopene in the diet?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Do black race patients have worse survival in colorectal cancer?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Can Antioxidant curcumin kill tumor cells?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Should we treat all patients with glaucoma?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is there an approved vaccine against Helicobacter pylori?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is Marburg virus a member of the family of the Ebola virus (Filoviridae)?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Can fingolimod be used during pregnancy?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is sectoral Heterochromia associated with Crohn's disease?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Methotrexate is an antifolate medication.", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is GC1118 effective for glioblastoma?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is COACH syndrome a rare autosomal recessive genetic disease characterized by liver fibrosis and related to portal hypertension.", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Can syphilis cause proctitis?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Can denosumab cause jaw necrosis?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is Upadacitinib effective for Crohn’s Disease?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is melatonin beneficial in the treatment of in cerebral ischemia-reperfusion injury:", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are Hemoglobin-Based Oxygen Carriers approved for human use?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is peritoneal dialysis the best option for infants with kidney failure?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is Lecanemab approved for Alzheimer’s Disease?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Can Ultrasonography be used to detect tumors in dogs and cats?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is CT colonography a cost-effective test for colorectal cancer screening?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "is Cryoglobulinemic vasculitis (CV), also known as mixed cryoglobulinemic syndrome (MCS), a systemic vasculitis that affects large blood vessels.", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is Periostin a novel biomarker of TH2-driven asthma?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is there an association between specific genotypes and the risk of ASD for Duchenne Muscular Dystrophy?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Can enhancer-promoter interactions form independently of genomic distance?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does physical exercise reduce the risk of recurrence from colorectal cancer?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is bowel transplantation commonly performed in patients with severe gastrointestinal disease?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Can fluoroquinolones be used for patient with myasthenia gravis?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Are BRAF V600E mutation associated to worse prognosis in colorectal cancer patients?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Has statin use been associated with a higher risk of dementia?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is DNA methylation always associated with gene silencing?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Are there any digital biomarkers for Duchenne Muscular Dystrophy?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is FOLFIRI plus Aflibercept a cost-effective treatment in patients with advanced colorectal caner?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is there an association between specific genotypes and the risk of ADHD for Duchenne Muscular Dystrophy?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is vemurafenib–cobimetinib promising for craniopharyngioma?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is there an association between specific genotypes and the risk of neurodevelopmental disorders for Becker Muscular Dystrophy?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is fish intake a protective factor against colorectal cancer?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Can procalcitonin be used as a predictor for mortality in paediatric sepsis?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is chemotherapy an effective treatment for patients with advance colorectal cancer and poor performance status (ECOG/PS >1)", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is short-course radiation therapy a cost-effective therapy in the neoadjuvant treatment of locally advanced rectal cancer?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are there any episignatures for Duchenne Muscular Dystrophy?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is vaccination against all arboviruses indicated for pregnant women?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is tumor expression of Topoisomerase I a biomarker of response to irinotecan in colorectal cancer patients therapy?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is Vitamin D deficiency associated with sepsis mortality?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Can the neonatal Pediatric Sepsis Biomarker Risk Model (nPERSEVERE) accurately predict mortality in neonatal sepsis?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Can calcium dietary supplementation reduce the risk of colorectal cancer?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is treatment with acetyl salicylic acid indicated to prevent colorectal adenomas?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Can Rozanolixizumab be used for treatment of multiple sclerosis?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Are FOLFIRINOX plus Bevacizumab the preferred therapy for left-sided RAS wild type advanced colorectal cancer with aggressive clinical presentation?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Can lactate levels predict mortality in paediatric sepsis?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Do elevated levels of procalcitonin help in diagnosing paediatric sepsis?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Should corticosteroids be considered as adjunctive therapy in paediatric sepsis management?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Can Connexin hemi channels be used for drug delivery?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Pasteurization kills Mycobacterium tuberculosis from infected cattle.", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is high blood pressure a clinical biomarker of response to Bevacizumab in advanced colorectal cancer patients?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is gout a very common inflammatory arthritis, which is caused by hyperbilirubinemia?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is Trifluridine/Tipiracil a preferential treatment over Regorafenib in elderly colorectal cancer patients?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Without immunization, rabies is a lethal disease.", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is transdermal glyceryl trinitrate effective for stroke?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Should UGT1A1 alteration be routinely determined in colorectal cancer patients?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are advanced directives an expression of the patient's wishes for future care in case they become cognitively impaired or find themselves in critical condition?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is surgical resection an appropriate treatment over immunotherapy in MSI-H locally advanced rectal cancer patients?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is One-carbon (1C) metabolism associated with folate?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is Depatuxizumab mafodotin effective for glioblastoma?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is the use of Bevacizumab indicated after progression to a previous regimen with Bevacizumab in advanced colorectal cancer patients?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is Tako-Tsubo syndrome is an irreversible form of an acute stress-related cardiomyopathy?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is UGT1A1 implicated in Crigler–Najjar syndrome?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Should PDYD polymorphism determination be routinely performed in patients with colorectal cancer patients?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does Lenvatinib plus pembrolizumab improve prognosis of advanced hepatocellular carcinoma?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is watch-and-wait policy after neoadjuvant therapy a cost-effective policy for locally advanced rectal cancer patients?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are senolytics used to treat cardiovascular disease?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Can Nitrofurantoin cause Lung Injury?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is Omaveloxolone effective for Friedreich Ataxia?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is Durvalumab effective for locally advanced cervical cancer?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is Loeys-Dietz syndrome (LDS) associated with Aortic Aneurysm?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is MIRPE, also known as the Nuss procedure, considered to be an very invasive form of surgical treatment?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Do PPIs increase the risk of gastric cancer?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Can enhancers act as promoters?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is Patisiran used for Transthyretin Cardiac Amyloidosis?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does early stage oral squamous cell carcinoma have good survival rates?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Are there any molecular signatures identified for the differentiation between bacterial and viral infections?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is there an approved vaccine to prevent Zika virus infection during pregnancy?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Can cytomegalovirus (CMV) be transmitted via breast milk to premature infants?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Can tacrolimus increase risk of Posterior Reversible Encephalopathy Syndrome?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Inflammatory breast cancer is the most aggressive form of breast cancer.", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is the majority of genetic variation present in the coding regions of the genome?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is zilucoplan effective for myasthenia gravis?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is liquid biopsy a cost-effective technique in general population screening for colorectal cancer?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Does chromatin accessibility affect CRISPR-Cas9 efficiency?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is Cri du Chat syndrome (CdCS) a genetic syndrome caused by deletions in the long arm of chromosome 5", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is ICD-10 encoding sensitive for capturing paediatric sepsis?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is Amivantamab used for non–small-cell lung cancer?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Do very elderly stage III colorectal cancer patients present clinical benefit from oxaliplatin-based adjuvant chemotherapy?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is there a specific cure for Ehlers-Danlos Syndrome?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Should routine PET-CT scan be indicated in the initial evaluation of locally advanced rectal cancer patients?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Can capivasertib be used for breast cancer?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is Kagami-Ogata associated with a deletion in chromosome 14", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does Plozasiran reduce the risk of pancreatitis?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is MAP3K15 associated with obesity?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Does glioblastoma commonly metastasize outside the central nervous system (CNS)?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Can melanoma occur in areas not exposed to sunlight?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is CYLD an extracellular matrix regulator?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Can gepotidacin be used for meningitis?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Are biologics used in pancreatic cancer?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does MGMT (O6-methylguanine-DNA methyltransferase) promoter methylation predict a better response to temozolomide?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Can Galcanezumab be used for Vestibular Migraine?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does DNA methylation always lead to gene silencing?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is Inebilizumab effective for the IgG4-Related Disease?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is botulism toxin A used to treat arthritis?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does loss of the tumour suppressor LKB1/STK11 contribute to cancer resistance?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is Ameloblastoma a malignant type of cancer?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Do CNVs contribute to the genetic architecture of familial generalized and focal epilepsies?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are biologicals safe during pregnancy?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Can a single gene be regulated by multiple enhancers?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Can the temporomandibular joint be successfully replaced?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does PTEN loss in GBM contribute to resistance against immunotherapy?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does pilates reduce pelvic pain?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is Faecalibacterium prausnitzii, a butyrate-producing bacteria in the human colon, an aerobic bacteria?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Do CD8+ T cells and NK cells both express cytotoxic granules like perforin and granzyme B?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Do mesenchymal-like glioblastoma cells show increased immune evasion?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Can Fasudil be used for subarachnoid haemorrhage?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is pollinosis another name for allergies to tree or grass pollen?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is Luvadaxistat effective for Friedreich's Ataxia?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is obesity a familial syndrome?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is there any biomarker for borderline personality disorder?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Have high values of blood pressure, body mass index (BMI), and non-high-density lipoprotein (HDL) cholesterol been associated with increased dementia risk in late life?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is there any DNA vaccine approved for use in humans?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is suicide ideation associated with GLP-1 agonists?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are physicians at higher risk of suicide than the general population?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is Infigratinib effective for Achondroplasia?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does neuroblastoma share mesenchymal-like transcriptional programs with triple-negative breast cancer (TNBC)?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is perampanel associated with homicidal ideation?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Can schizophrenia be diagnosed after 50?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Has any single infectious agent been identified as the cause of irritable bowel syndrome?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Can a mother positive for Hepatitis B breastfeed?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "is Anopheles the genus of a parasitic fly?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Are respiratory measurements correlated with disease severity in Duchenne Muscular Dystrophy?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is age an underlying factor in the eye disease AMD?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does the consensus molecular subtype (CMS) classification for colorectal cancer any use in routine clinical practice?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is mucopolysaccharidosis-plus syndrome (MPSPS) a X-linked disease?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is the inactivation of the X chromsome linked to cognition?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are transcription factors of the GATA family found in the brain?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is there any role between AGRN and Myasthenia gravis?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is high WEE1 expression linked to PARP inhibition resistance?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is there a shift in the cell states of glioblastoma during recurrence?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Can stem cell therapies be used to treat xerostomia", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is creatinine usually elevated in Drug-induced intestinal neuropathy(DAIN)?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Are systemic beta lactams considered harmful to the human microbiome?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is childhood asthma more common in highly polluted areas?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Does nucleosomal DNA have topological memory?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is Geographic Atrophy(GA) found in the hand or foot?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Are ameleographics (AKA tooth prints) useful for forensic identification?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is the use of surfactant restricted to neonatology?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Should Zotiraciclib be used for glioblastoma?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Do biopharmaceuticals have a role in the treatment of depression?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are microglia involved in synaptic pruning during development?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Do natural killer (NK) cells require antigen presentation to eliminate cancer cells?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Can GLP-1 receptor agonists be used for obesity in children under 10 years of age?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Are radiomic features useful in predicting survival in glioblastoma patients?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "In patients with acute liver failure associated with paracetamol overdose does N‐acetylcysteine treatment improve survival?.", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Can sertraline be used in children under 10?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Do misfolded and aggregated proteins build up in neurodegenerative illnesses, which causes neuronal dysfunction and ultimately neuronal death?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is takotsubo cardiomyopathy more common in men?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is Laparoscopic salpingectomy used to treat testicular cancer?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Do glioblastoma tumors have a high degree of lymphocyte infiltration?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is Electroconvulsive Therapy used for any type of epilepsy?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Do T cells enter the CNS in healthy individuals?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is urolithiasis the same thing as kidney stones?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Has Antibiotic use induced hiccups?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are microglia derived from the same lineage as peripheral macrophages?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Can newborns have glaucoma?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is delirium a frequent complication after cardiac surgery?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Are there any studies on the genetics of suicide?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Do MiOXSYS and OxiSperm measure ROS(Reactive Oxygen Species) in sperm?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Is obesity a risk factor for sleep apnea?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is a single-nucleotide polymorphism (SNP) the same as a mutation?", "answer": "no", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "B"}
+{"question": "Do hyaluronic acid injections improve knee pain?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is Peto's Paradox associated with cancer rates?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
+{"question": "Is Bacillus Clausii a probiotic?", "answer": "yes", "options": {"A": "yes", "B": "no"}, "meta_info": "BioASQ", "answer_idx": "A"}
