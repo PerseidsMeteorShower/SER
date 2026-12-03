@@ -33,17 +33,19 @@ pip install -r requirements.txt
 python -m spacy download en_core_web_sm
 ```
 
-4. Replace the API key and endpoint with your own API configuration in the config.json:
+4. Set API configuration in the config.json:
 ```bash
 {
-    "API_KEY": "your_api_key_here",
-    "AZURE_ENDPOINT": "your_azure_endpoint_here"
+    "api_key": "your_api_key_here",
+    "api_version": "your_api_version_here",
+    "azure_endpoint": "https://your-resource.openai.azure.com",
+    "deployment": "your_deployment_here"
 }
 ```
 
 ## Usage
 
-Run all commands from the repository root. Download the embedding model first; see [model download instructions](MedEmbed_large_v0_1/README.md).
+Run all commands from the repository root.
 
 1. Compute KG embeddings
 
@@ -63,7 +65,7 @@ Parameters:
 python main.py --object_dataset_name medqa --kg_name primeKG --model_path MedEmbed_large_v0_1 --batch_size 8 --limit 10000 --result_folder result > output.log
 ```
 
-Use a test dataset name from `dataset_configs.yml`. Before switching test datasets, reset the KG database and index cache as described in [the PrimeKG cache instructions](embeddings/primeKG/README.md).
+Use a test dataset name from `dataset_configs.yml`. Before switching test datasets, reset the KG database and index cache as described in [cache instructions](embeddings/primeKG/README.md).
 
 Parameters:
 
@@ -79,7 +81,7 @@ Parameters:
 Use the scripts in `finetune` to prepare the training data:
 
 ```bash
-python finetune/1-prepare_finetune_batch.py --model_path MedEmbed_large_v0_1 --batch_size 4 --output_dir transformed_data
+python finetune/1-prepare_finetune_batch.py --model_path MedEmbed_large_v0_1 --batch_size 8 --output_dir transformed_data
 python finetune/2-upload.py --file_path batch-finetune-medqa
 python finetune/3-download.py --file_path batch-finetune-medqa
 ```
@@ -92,10 +94,10 @@ After downloading results for all five datasets, build the final training data:
 python finetune/4-build_finetune_data.py  --output_dir transformed_data
 ```
 
-The final training data is saved in `transformed_data`.
+The final training data is `transformed_data/final-finetune-dataset.json`.
 
 
-After fine-tuning, modify `main.py` to use your fine-tuned local model instead of calling a closed-source model via its API. Then run SER in the same way as shown in Option A.
+Then fine-tuning local model with the training data. Modify `llm.py` to use the fine-tuned model instead of calling a closed-source model via its API. Then run SER in the same way as shown in Option A.
 
 Parameters:
 
@@ -103,5 +105,5 @@ Parameters:
 * --model_path: Path to the semantic embedding model.
 * --batch_size: Number of questions processed per batch.
 * --file_path: Batch directory containing requests and task records.
-* --output_dir: Output directory for prepared data and the final training data.
+* --output_dir: Output directory for pending data and the final training data.
 

@@ -15,20 +15,19 @@ import argparse
 import asyncio
 import io
 import gc
-import httpx
-from collections import Counter
 import math
 
 from transformers import AutoTokenizer, AutoModel, set_seed
 
 import numpy as np
-from util import ROOT, resolve_project_path, EmbeddingManager, WikipediaTextExtractor, init_logger
+from util import ROOT, resolve_project_path, EmbeddingManager, WikipediaTextExtractor
 from data_kg import (
     initialize_kg_system, sample_rule_instances_optimized_v2,
     sample_rule_body_paths_optimized, add_new_facts,
 )
 from data_qa import QADataset, load_dataset_configs
 from eval import update_answer, final_evaluate
+from llm import llm_async
 
 sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8')
 
@@ -38,12 +37,6 @@ if torch.cuda.is_available():
     torch.cuda.manual_seed_all(2)
 np.random.seed(2)
 set_seed(2)
-
-with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "config.json"),
-          "r", encoding="utf-8") as config_file:
-    config = json.load(config_file)
-API_KEY = config["API_KEY"]
-AZURE_ENDPOINT = config["AZURE_ENDPOINT"]
 
 device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 print("Using device:", device)
@@ -392,70 +385,6 @@ def get_answer(content):
         print('Initial response content:', content)
         return None, None, None, None, None
 
-async def llm_async(full_question, examples, prompt_path, response_path):
-    max_retries = 100
-    retry_delay = 10
-    filtered_bool = False
-
-    messages = []
-    for example in examples:
-        user_message = {"role": "user", "content": example[0]}
-        assistant_message = {"role": "assistant", "content": json.dumps(example[1])}
-        messages.append(user_message)
-        messages.append(assistant_message)
-    messages.append({"role": "user", "content": full_question})
-
-    for i in range(max_retries):
-        try:
-            api_key = API_KEY
-            endpoint = AZURE_ENDPOINT
-            headers = {
-                "Content-Type": "application/json",
-                "api-key": api_key
-            }
-            payload = {
-                "messages": messages,
-                "temperature": 0.0
-            }
-
-            async with httpx.AsyncClient() as client:
-                response = await client.post(endpoint, headers=headers, json=payload, timeout=60)
-                response.raise_for_status()
-                result = response.json()
-                contents = result["choices"][0]["message"]["content"]
-
-            pass
-        except Exception as e:
-            error_message = str(e)
-            
-            if "Error code: 400" in error_message and "content_filter" in error_message:
-                contents = 'filtered'
-                print('filtered')
-                filtered_bool = True
-                break
-            elif "400" in error_message:
-                contents = 'filtered 400'
-                print('filtered 400')
-                filtered_bool = True
-                break
-            
-            
-            else:
-                print(f"error:", error_message)
-                if i < max_retries - 1:
-                    print(f"Retrying after {retry_delay} seconds...")
-                    await asyncio.sleep(retry_delay)
-                    print(f"Attempting retry #{i+2}...")
-                else:
-                    print("Maximum retry limit reached, exit program.")
-                    contents = error_message
-                    filtered_bool = True
-                    break
-        else:
-            break
-
-    return contents, filtered_bool, messages
-
 def add_instance(all_ins, new_ins):
     if len(new_ins) > 0:
         new_ins = sorted(new_ins, key=lambda x: x['score'], reverse=True)
@@ -463,9 +392,7 @@ def add_instance(all_ins, new_ins):
     return all_ins
 
 
-async def process_question_async(data, counter, extractor, model, tokenizer, device, manager_nouns, manager_verbs, 
-                               kg_db, cached_index, classed_rules, top_k_similar, target_samples_num, prompt_path, response_path, kg_name, lower_oundary):
-    
+async def process_question_async(data, counter, extractor, model, tokenizer, device, manager_nouns, manager_verbs, kg_db, cached_index, classed_rules, top_k_similar, target_samples_num, kg_name, lower_oundary):
     question = data['question']
     context = data['options']
     noun_bool = False
@@ -551,7 +478,7 @@ async def process_question_async(data, counter, extractor, model, tokenizer, dev
         
         examples, used_instances = generate_examples(sampled_instances_all, kg_name, target_samples_num)
         full_question, cop, prefix = general_question(data, used_instances, sampled_knowledge_all, target_samples_num)
-        contents, filtered_bool, messages = await llm_async(full_question, examples, prompt_path, response_path)
+        contents, filtered_bool, messages = await llm_async(full_question, examples)
         
         if verb_bool:
             print('record:', len_all_same_nouns_set_q, len(similar_nouns_score_q),len(sampled_instances_q),len(sampled_knowledge_q),'noun',len_all_same_nouns_set,len(similar_nouns_score),len(sampled_instances_noun),len(sampled_knowledge_noun),'verb',len(sampled_instances_verb),len(sampled_knowledge_verb))
@@ -603,34 +530,22 @@ def check_list(entities, type_name):
     return entities
 
 
-def process_llm_result(query_counter, result, save_path1, save_path3, classed_rules, 
-                      correct_counter, incorrect_counter, none_counter, 
-                      pending_counter, save_path5, save_path6, save_path7, 
-                      save_path8, kg_db, cached_index, manager_verbs, manager_nouns, model, tokenizer, device,
-                      rhead_exist_counter, add_rule_counter, add_rule_embedding_counter, add_entity_embedding_counter, add_instance_counter, update_rule_counter, rule_exist_counter,
-                      rhead_exist_counter_path, add_rule_counter_path, add_rule_embedding_counter_path, add_entity_embedding_counter_path, add_instance_counter_path, update_rule_counter_path, rule_exist_counter_path,
-                      save_path4, metrics, answer_correctness, verify_rule_counter, verify_rule_counter_path):
-    
+def process_llm_result(query_counter, result, correctness_path, classed_rules,
+                       kg_db, cached_index, manager_verbs, manager_nouns,
+                       model, tokenizer, device, answer_correctness):
     contents = result['contents']
     filtered_bool = result['filtered_bool']
     cop = result['cop']
     used_instances = result['used_instances']
     task_counter = result['counter']
-    messages = result['messages']
-    prefix = result['prefix']
 
     if filtered_bool:
         print("Content filtered")
         
         correctness_record = (task_counter, query_counter, 9.0)
-        with open(save_path3, 'a', encoding='utf-8') as f:
+        with open(correctness_path, 'a', encoding='utf-8') as f:
             f.write(f"{correctness_record}\n")
     else:
-        with open(save_path1, 'a', encoding='utf-8') as f:
-            f.write(str(contents) + '\n')
-        with open(save_path6, 'a', encoding='utf-8') as f:
-            
-            f.write(str(messages) + '\n')
         
         json_contents, answer_type, relation_head, relation_bodies, entities = get_answer(contents)
         if answer_type == None:
@@ -651,21 +566,13 @@ def process_llm_result(query_counter, result, save_path1, save_path3, classed_ru
                         score, records, body1, body2 = rule
                         if body1 == used_body1 and body2 == used_body2:
                             rule[1][0] = rule[1][0] + 1
-                            with open(save_path5, 'a', encoding='utf-8') as f:
-                                f.write(f"[{direct_relation}, {rule}]\n")
                             if rule[0] < 50 and rule[0] < 1.0:
                                 print(f"Rule {rule} updated, count: {rule[1]}")
                                 rule[0] = rule[1][1] + 0.1 * math.log(1 + rule[1][0])
-                                update_rule_counter += 1
-                                with open(update_rule_counter_path, 'a', encoding='utf-8') as f:
-                                    f.write(f"({task_counter}, {query_counter}, {update_rule_counter})\n")
                             elif rule[0] == 50 and rule[1][0] >= 1:
                                 print(f"Rule {rule} verified, count: {rule[1]}")
                                 rule[0] = 0.8
                                 rule[1] = [0.0, 0.8]
-                                verify_rule_counter += 1
-                                with open(verify_rule_counter_path, 'a', encoding='utf-8') as f:
-                                    f.write(f"({task_counter}, {query_counter}, {verify_rule_counter})\n{rule}\n")
                             break
 
                 if relation_head:    
@@ -673,9 +580,6 @@ def process_llm_result(query_counter, result, save_path1, save_path3, classed_ru
                     new_body1, new_body2 = relation_bodies
                     
                     if relation_head in classed_rules:
-                        rhead_exist_counter += 1
-                        with open(rhead_exist_counter_path, 'a', encoding='utf-8') as f:
-                            f.write(f"({task_counter}, {query_counter}, {rhead_exist_counter})\n")
                         new_bool = True
                         for rule in classed_rules[relation_head]:
                             score, records, body1, body2 = rule
@@ -686,69 +590,46 @@ def process_llm_result(query_counter, result, save_path1, save_path3, classed_ru
                                     print(f"Rule {rule} verified, count: {rule[1]}")
                                     rule[0] = 0.8
                                     rule[1] = [0.0, 0.8]
-                                    verify_rule_counter += 1
-                                    with open(verify_rule_counter_path, 'a', encoding='utf-8') as f:
-                                        f.write(f"({task_counter}, {query_counter}, {verify_rule_counter})\n{rule}\n")
-                                with open(save_path5, 'a', encoding='utf-8') as f:
-                                    f.write(f"[secondary_exist, {relation_head}, {rule}]\n")
-                                rule_exist_counter += 1
-                                with open(rule_exist_counter_path, 'a', encoding='utf-8') as f:
-                                    f.write(f"({task_counter}, {query_counter}, {rule_exist_counter})\n")
                                 new_bool = False
                                 break
                         if new_bool:
                             classed_rules[relation_head].append(new_rule)
-                            with open(save_path5, 'a', encoding='utf-8') as f:
-                                f.write(f"[secondary_new_exhead, {relation_head}, {new_rule}]\n")
                     else:
                         classed_rules[relation_head] = [new_rule]
-                        add_rule_counter += 1
-                        with open(add_rule_counter_path, 'a', encoding='utf-8') as f:
-                            f.write(f"({task_counter}, {query_counter}, {add_rule_counter})\n")
-                        with open(save_path5, 'a', encoding='utf-8') as f:
-                            f.write(f"[secondary_new, {relation_head}, {new_rule}]\n")
 
                     if kg_db.has_no_fact(entities[0]):
                         new_embeddings = get_sentence_embeddings([entities[0]], model, tokenizer, device)
                         
                         embedding_np = new_embeddings.cpu().numpy()
                         manager_nouns.add_word_embedding(entities[0], embedding_np)
-                        add_entity_embedding_counter += 1
-                        with open(add_entity_embedding_counter_path, 'a', encoding='utf-8') as f:
-                            f.write(f"({task_counter}, {query_counter}, {add_entity_embedding_counter})\n")
 
                     
                     if kg_db.has_no_fact_by_relation(relation_head):
                         new_embeddings = get_sentence_embeddings([relation_head], model, tokenizer, device)
                         embedding_np = new_embeddings.cpu().numpy()
                         manager_verbs.add_word_embedding(relation_head, embedding_np)
-                        add_rule_embedding_counter += 1
-                        with open(add_rule_embedding_counter_path, 'a', encoding='utf-8') as f:
-                            f.write(f"({task_counter}, {query_counter}, {add_rule_embedding_counter})\n")
 
                     
                     new_facts = [(entities[0], relation_bodies[0], entities[1]), (entities[1], relation_bodies[1], entities[2]), (entities[0], relation_head, entities[2])]
                     add_new_facts(kg_db, cached_index, new_facts)
-                    add_instance_counter += 3
-                    with open(add_instance_counter_path, 'a', encoding='utf-8') as f:
-                        f.write(f"({task_counter}, {query_counter}, {add_instance_counter})\n")
 
-        with open(save_path3, 'a', encoding='utf-8') as f:
+        with open(correctness_path, 'a', encoding='utf-8') as f:
             f.write(f"{correctness_record}\n")
     
-    return correct_counter, incorrect_counter, none_counter, classed_rules, metrics, answer_correctness
 
 async def main_async():
-    parser = argparse.ArgumentParser(description="Run medical SER reasoning with online KG feedback.")
+    parser = argparse.ArgumentParser(description="Run SER.")
     parser.add_argument('--model_path', type=str, default= 'MedEmbed_large_v0_1', help="Path to the model for semantic embedding")
     parser.add_argument('--object_dataset_name', type=str, help="Name of the QA dataset configuration")
     parser.add_argument('--limit', type=int, default=100000000, help="Limit number of questions to process")
     parser.add_argument('--lower_oundary', type=float, default=300.0, help="lower boundary of similarity")
-    parser.add_argument('--batch_size', type=int, default=16, help="Batch size for processing")
+    parser.add_argument('--batch_size', type=int, default=2, help="Maximum number of question tasks in flight")
     parser.add_argument('--result_folder', type=str, default='result-async', help="output folder for results")
     parser.add_argument('--query_limit', type=int, default=1000000, help="Limit number of queries to process")
     parser.add_argument('--kg_name', type=str, help="Knowledge graph name")
     args = parser.parse_args()
+    if args.batch_size < 1:
+        parser.error('--batch_size must be at least 1.')
 
     root_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'datasets') + os.sep
     kg_name = args.kg_name
@@ -801,48 +682,18 @@ async def main_async():
     dataset_names = dataset_configs.keys()
     assert object_dataset_name in dataset_names
     
-    logger = init_logger(name=object_dataset_name)
-    logger.info("Start reasoning generation for dataset: " + object_dataset_name)
+    print("Start reasoning generation for dataset: " + object_dataset_name)
     
     qa_dataset = QADataset(**dataset_configs[object_dataset_name])
 
     result_folder = str(resolve_project_path(args.result_folder)) + os.sep
-    save_path1 = result_folder + 'llm_answer-async.txt'
-    save_path2 = result_folder + 'answer_statistics-async.txt'
-    save_path3 = result_folder + 'correctness-async.txt'
-    save_path4 = 'classed_rules_new-async.txt'
-    save_path5 = result_folder + 'classed_rules_process-async.txt'
-    prompt_path = result_folder + 'prompt-async.txt'
-    response_path = result_folder + 'response-async.txt'
-    save_path6 = result_folder + 'llm_messages-async.txt'
-    save_path7 = result_folder + 'llm_messages_2-async.txt'
-    save_path8 = result_folder + 'llm_messages_2_textual_form-async.txt'
-    rhead_exist_counter_path = result_folder + 'counter_rhead_exist-async.txt'
-    add_rule_counter_path = result_folder + 'counter_add_rule-async.txt'
-    add_rule_embedding_counter_path = result_folder + 'counter_add_rule_embedding-async.txt'
-    add_entity_embedding_counter_path = result_folder + 'counter_add_entity_embedding-async.txt'
-    add_instance_counter_path = result_folder + 'counter_add_instance-async.txt'
-    update_rule_counter_path = result_folder + 'counter_update_rule-async.txt'
-    rule_exist_counter_path = result_folder + 'counter_rule_exist-async.txt'
-    verify_rule_counter_path = result_folder + 'counter_verify_rule-async.txt'
+    statistics_path = result_folder + 'answer_statistics.txt'
+    correctness_path = result_folder + 'correctness-log.txt'
+    rules_path = result_folder + 'rules_new.txt'
 
     counter = 0
-    none_counter = 0
-    correct_counter = 0
-    incorrect_counter = 0
     query_counter = 0
-    answer_statistics = {}
-    rhead_exist_counter = 0
-    add_rule_counter = 0
-    add_rule_embedding_counter = 0
-    add_entity_embedding_counter = 0
-    add_instance_counter = 0
-    update_rule_counter = 0
-    rule_exist_counter = 0
-    save_counter = 0
-    verify_rule_counter = 0
 
-    metrics = Counter()
     answer_correctness = []
 
     top_k_similar = 10  
@@ -861,8 +712,7 @@ async def main_async():
         os.makedirs(result_folder)
 
     
-    pending_task = None
-    pending_counter = 0
+    pending_tasks = []
     for data in tqdm(qa_dataset, desc="progress", total=limit):
         if counter >= limit or query_counter > query_limit:  
             break
@@ -871,23 +721,20 @@ async def main_async():
         current_task = asyncio.create_task(
             process_question_async(data, counter, extractor, model, tokenizer, device, 
                                     manager_nouns, manager_verbs, kg_db, cached_index, 
-                                    classed_rules, top_k_similar, target_samples_num, prompt_path, response_path, kg_name, lower_oundary)
+                                    classed_rules, top_k_similar, target_samples_num, kg_name, lower_oundary)
         )
         
         
-        if pending_task is not None:
-            result = await pending_task
+        pending_tasks.append(current_task)
+        if len(pending_tasks) >= batch_size:
+            result = await pending_tasks.pop(0)
             
             
             if result is not None:
                 query_counter += 1
-                correct_counter, incorrect_counter, none_counter, classed_rules, metrics, answer_correctness = process_llm_result(
-                    query_counter, result, save_path1, save_path3, classed_rules, 
-                    correct_counter, incorrect_counter, none_counter, counter-1, 
-                    save_path5, save_path6, save_path7, save_path8, kg_db, cached_index, manager_verbs, manager_nouns, model, tokenizer, device,
-                    rhead_exist_counter, add_rule_counter, add_rule_embedding_counter, add_entity_embedding_counter, add_instance_counter, update_rule_counter, rule_exist_counter,
-                    rhead_exist_counter_path, add_rule_counter_path, add_rule_embedding_counter_path, add_entity_embedding_counter_path, add_instance_counter_path, update_rule_counter_path, rule_exist_counter_path,
-                    save_path4, metrics, answer_correctness, verify_rule_counter, verify_rule_counter_path
+                process_llm_result(
+                    query_counter, result, correctness_path, classed_rules, kg_db, cached_index,
+                    manager_verbs, manager_nouns, model, tokenizer, device, answer_correctness,
                 )
                 
                 
@@ -897,37 +744,22 @@ async def main_async():
                     similar_words_cache.clear()
                     gc.collect()  
                     
-                if counter - save_counter >= 500:
-                    save_counter = counter
-                    with open(result_folder + str(counter) + save_path4, 'w', encoding='utf-8') as f:
-                        
-                        for classed_rules_head in sorted(classed_rules.keys()):  
-                            classed_rules_rules = classed_rules[classed_rules_head]
-                            for classed_rules_rule in classed_rules_rules:
-                                classed_rules_score, classed_rules_count, classed_rules_body1, classed_rules_body2 = classed_rules_rule
-                                rule_line = f"{classed_rules_score}, {classed_rules_count}\t{classed_rules_head} <-- {classed_rules_body1}, {classed_rules_body2}\n"
-                                f.write(rule_line)
             
         
-        pending_task = current_task
-        pending_counter = counter
+
         
     
-    if pending_task is not None:
+    for pending_task in pending_tasks:
         result = await pending_task
         
         if result is not None:
             query_counter += 1
-            correct_counter, incorrect_counter, none_counter, classed_rules, metrics, answer_correctness = process_llm_result(
-                query_counter, result, save_path1, save_path3, classed_rules, 
-                correct_counter, incorrect_counter, none_counter, counter-1, 
-                save_path5, save_path6, save_path7, save_path8, kg_db, cached_index, manager_verbs, manager_nouns, model, tokenizer, device,
-                rhead_exist_counter, add_rule_counter, add_rule_embedding_counter, add_entity_embedding_counter, add_instance_counter, update_rule_counter, rule_exist_counter,
-                rhead_exist_counter_path, add_rule_counter_path, add_rule_embedding_counter_path, add_entity_embedding_counter_path, add_instance_counter_path, update_rule_counter_path, rule_exist_counter_path,
-                save_path4, metrics, answer_correctness, verify_rule_counter, verify_rule_counter_path
+            process_llm_result(
+                query_counter, result, correctness_path, classed_rules, kg_db, cached_index,
+                manager_verbs, manager_nouns, model, tokenizer, device, answer_correctness,
             )
 
-    with open(result_folder + str(counter) + save_path4, 'w', encoding='utf-8') as f:
+    with open(rules_path, 'w', encoding='utf-8') as f:
         
         for classed_rules_head in sorted(classed_rules.keys()):  
             classed_rules_rules = classed_rules[classed_rules_head]
@@ -937,10 +769,10 @@ async def main_async():
                 f.write(rule_line)
 
     metrics_dict = final_evaluate(answer_correctness)
-    with open(save_path2, 'w', encoding='utf-8') as f:
+    with open(statistics_path, 'w', encoding='utf-8') as f:
         for key, value in metrics_dict.items():
             f.write(f"{key}: {value}\n")
-    print('save:', save_path2)
+    print('save:', statistics_path)
 
     manager_nouns.close()
     manager_verbs.close()

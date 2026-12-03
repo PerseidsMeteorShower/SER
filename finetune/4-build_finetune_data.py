@@ -20,7 +20,7 @@ from util import (
 
 
 def parse_args():
-    parser = argparse.ArgumentParser(description='Validate the five downloaded GPT batches and write the final 1w dataset.')
+    parser = argparse.ArgumentParser(description='Validate the downloaded batches and write the final dataset.')
     parser.add_argument('--batch_root', type=Path, default=ROOT)
     parser.add_argument('--mapping_dir', type=Path, default=ROOT / 'transformed_data')
     parser.add_argument('--output_dir', type=Path, default=ROOT / 'transformed_data')
@@ -69,13 +69,11 @@ def load_candidates(dataset, batch_root, mapping_dir):
     questions = load_json(mapping_path(dataset, mapping_dir))
     messages, full_records, seen = [], [], set()
     for request_path in request_files(dataset, batch_root, len(questions)):
-        result_path = request_path.parent / 'result' / (request_path.name + '+results.json')
+        result_path = request_path.parent / 'result' / (request_path.stem + '-processed.json')
 
         raw_answers = load_raw_answers(result_path)
         parsed = collect_results(raw_answers)
-        counter, _, ids, valid, irrelevant_extra, dependent_null = validate_results(parsed)
-        save_json(Path(str(result_path) + '.irrelevant_with_extra.json'), irrelevant_extra)
-        save_json(Path(str(result_path) + '.non_irrelevant_with_null.json'), dependent_null)
+        counter, _, ids, valid, _, _ = validate_results(parsed)
         print(f'{dataset}/{request_path.name}: dependency={dict(counter)}, valid={len(valid)}')
         print_missing_question_ids(ids)
         allowed = expected_ids(request_path, questions)
@@ -116,10 +114,8 @@ def finalize(candidates, output_dir):
     final_messages = [item for item in selected_messages
                       if item['messages_token_len'] <= MAX_MESSAGES_TOKEN_LEN]
     output_dir = Path(output_dir)
-    save_json(output_dir / 'me_train_messages-1w.json', final_messages)
+    save_json(output_dir / 'final-finetune-dataset.json', final_messages)
 
-    save_json(output_dir / 'combined_train_messages-1w.json', selected_records)
-    save_json(output_dir / 'combined_train_messages-pert2-1w.json', remaining_records)
     print(f'base={len(base_messages)}, first_third={cut}, selected={len(selected_messages)}, '
           f'final={len(final_messages)}, unused_base={len(remaining_records)}')
     return final_messages, selected_records, remaining_records
@@ -130,7 +126,7 @@ def build(batch_root, mapping_dir, output_dir):
     for dataset in DATASETS:
         questions = load_json(mapping_path(dataset, mapping_dir))
         for request in request_files(dataset, batch_root, len(questions)):
-            result = request.parent / 'result' / (request.name + '+results.json')
+            result = request.parent / 'result' / (request.stem + '-processed.json')
             if not result.is_file():
                 raise FileNotFoundError(f'Download this dataset before building the final file: {result}')
     candidates = {dataset: load_candidates(dataset, batch_root, mapping_dir) for dataset in DATASETS}

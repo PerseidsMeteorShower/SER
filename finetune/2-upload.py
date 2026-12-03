@@ -6,7 +6,7 @@ import argparse
 from openai import OpenAI
 
 
-parser = argparse.ArgumentParser(description="Train model with given parameters.")
+parser = argparse.ArgumentParser(description="Upload batches.")
 
 parser.add_argument('--file_path', type=str, default= 'batch-270-bioasq')
 global args
@@ -61,20 +61,12 @@ for file_name in file_names:
 
 
 
-with open(root_path+'data_id_list.txt', 'w') as f:
-    for item in id_list:
-        f.write("%s\n" % item)
-
 with open(root_path+'data_id_dict.json', 'w') as f:
     json.dump(id_dict, f)
 
 print('Finish uploading jsonl files.')
 
 
-
-with open(root_path+'data_id_list.txt') as f:
-    id_list = f.readlines()
-    id_list = [x.strip() for x in id_list]
 
 create_list = []
 create_id_list = []

@@ -6,7 +6,7 @@ import argparse
 from openai import OpenAI
 
 
-parser = argparse.ArgumentParser(description="Train model with given parameters.")
+parser = argparse.ArgumentParser(description="Check status.")
 
 parser.add_argument('--file_path', type=str, default= 'batch-270-bioasq')
 global args

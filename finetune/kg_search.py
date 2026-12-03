@@ -1,5 +1,4 @@
 import os
-import json
 from pathlib import Path
 import sys
 from collections import defaultdict
@@ -13,7 +12,7 @@ import numpy as np
 import torch
 from tqdm import tqdm
 from transformers import AutoTokenizer, AutoModel, set_seed
-from util import EmbeddingManager, WikipediaTextExtractor, init_logger
+from util import EmbeddingManager, WikipediaTextExtractor
 from data_kg import initialize_kg_system, find_matching_paths_between_entities
 from data_qa import QADataset, load_dataset_configs
 
@@ -252,15 +251,7 @@ def process_prepared_question(
     print('No matching paths found')
     return None
 
-def process_llm_result(
-    query_counter,
-    result,
-    questions_log_path,
-    answers_log_path,
-    matching_stats_log_path,
-    kg_paths_log_path
-):
-
+def process_llm_result(query_counter, result):
     options = result['options']
     filtered_bool = result['filtered_bool']
     cop = result['cop']
@@ -279,14 +270,6 @@ def process_llm_result(
     print('answer:', cop)
     print('record:', filtered_bool)
     print('instances:', instances)
-    with open(questions_log_path, 'a', encoding='utf-8') as f:
-        f.write(f'{(task_counter, str(messages) + str(options))}\n')
-    with open(answers_log_path, 'a', encoding='utf-8') as f:
-        f.write(f'{(task_counter, cop)}\n')
-    with open(matching_stats_log_path, 'a', encoding='utf-8') as f:
-        f.write(f'{(task_counter, filtered_bool)}\n')
-    with open(kg_paths_log_path, 'a', encoding='utf-8') as f:
-        f.write(f'{(task_counter, instances)}\n')
     return {
         'query_counter': query_counter,
         'task_counter': task_counter,
@@ -348,18 +331,9 @@ def run(args, yesno):
     dataset_configs = load_dataset_configs()
     dataset_names = dataset_configs.keys()
     assert object_dataset_name in dataset_names
-    logger = init_logger(name=object_dataset_name)
-    logger.info('Start reasoning generation for dataset: ' + object_dataset_name)
     qa_dataset = QADataset(**dataset_configs[object_dataset_name])
-    result_folder = args.result_folder + '/'
-    kg_results_path = result_folder + 'kg_results.json'
-    questions_log_path = result_folder + 'questions_log.txt'
-    answers_log_path = result_folder + 'answers_log.txt'
-    matching_stats_log_path = result_folder + 'matching_stats_log.txt'
-    kg_paths_log_path = result_folder + 'kg_paths_log.txt'
-    counter = args.begin_task_counter
-    query_counter = args.begin_query_counter
-    last_snapshot_task_counter = 0
+    counter = 0
+    query_counter = 0
     all_results = []
     top_k_similar = 10
     limit = args.limit
@@ -369,9 +343,7 @@ def run(args, yesno):
     print('test_set_path:', object_dataset_name)
     print(f'Processing limit: {limit}, batch_size: {batch_size}')
     print(f'top_k_similar: {top_k_similar}')
-    if not os.path.exists(result_folder):
-        os.makedirs(result_folder)
-    dataset_index = max(0, args.begin_task_counter)
+    dataset_index = 0
     dataset_len = len(qa_dataset)
     with tqdm(desc='progress', total=limit) as pbar:
         while counter < limit and query_counter <= query_limit:
@@ -409,23 +381,8 @@ def run(args, yesno):
                 if result == None:
                     continue
                 query_counter += 1
-                all_result = process_llm_result(
-                    query_counter,
-                    result,
-                    questions_log_path,
-                    answers_log_path,
-                    matching_stats_log_path,
-                    kg_paths_log_path
-                )
+                all_result = process_llm_result(query_counter, result)
                 all_results.append(all_result)
-            if counter - last_snapshot_task_counter >= 500:
-                last_snapshot_task_counter = counter
-                kg_results_snapshot_path = result_folder + f'kg_results_snapshot_{counter}.json'
-                with open(kg_results_snapshot_path, 'w', encoding='utf-8') as f:
-                    json.dump(all_results, f, indent=2)
-    with open(kg_results_path, 'w', encoding='utf-8') as f:
-        json.dump(all_results, f, indent=2)
-    print('save:', kg_results_path)
     manager_nouns.close()
     manager_verbs.close()
     kg_db.close()

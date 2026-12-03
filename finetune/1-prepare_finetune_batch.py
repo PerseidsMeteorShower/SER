@@ -15,49 +15,24 @@ from prompts_and_tokens import FINETUNE_GPT_SYSTEM, GPT_USER
 
 REQUESTS_PER_PART = 3000
 
+with (ROOT / 'config.json').open('r', encoding='utf-8') as config_file:
+    config = json.load(config_file)
+
 
 def parse_args():
-    parser = argparse.ArgumentParser(description="Prepare one dataset's GPT requests, retaining original provenance artifacts.")
+    parser = argparse.ArgumentParser(description="Prepare Batch requests for one training dataset.")
     parser.add_argument('--object_dataset_name', required=True, choices=DATASETS)
     parser.add_argument('--model_path', default='MedEmbed_large_v0_1')
     parser.add_argument('--limit', type=int, default=100000000)
     parser.add_argument('--batch_size', type=int, default=4)
     parser.add_argument('--lower_oundary', type=float, default=0.0)
-    parser.add_argument('--result_folder', help='KG snapshots/logs; default result-new27-<dataset>.')
     parser.add_argument('--query_limit', type=int, default=1000000)
-    parser.add_argument('--begin_task_counter', type=int, default=0)
-    parser.add_argument('--begin_query_counter', type=int, default=0)
-    parser.add_argument('--input_files', nargs='+', type=Path,
-                        help='Explicitly use existing KG results, in order, instead of running KG search.')
     parser.add_argument('--output_dir', type=Path, default=ROOT / 'transformed_data')
     parser.add_argument('--batch_root', type=Path, default=ROOT)
     args = parser.parse_args()
-    if args.begin_task_counter < 0 or args.begin_query_counter < 0:
-        parser.error('Starting counters must be nonnegative.')
-    if args.input_files and (args.begin_task_counter or args.begin_query_counter):
-        parser.error('--input_files already supplies KG results; starting counters apply only to KG search.')
     args.output_dir = resolve_project_path(args.output_dir)
     args.batch_root = resolve_project_path(args.batch_root)
-    default_folder = ROOT / ('result-new27-' + args.object_dataset_name)
-    args.result_folder = str(resolve_project_path(args.result_folder or default_folder))
     return args
-
-
-def read_segments(paths):
-    records = []
-    seen_tasks = set()
-    for path in paths:
-        segment = load_json(resolve_project_path(path))
-        if not isinstance(segment, list):
-            raise ValueError(f'Expected a KG result list: {path}')
-        for record in segment:
-            task = record.get('task_counter')
-            if task is not None:
-                if task in seen_tasks:
-                    raise ValueError(f'Overlapping task_counter {task} in {path}; select nonoverlapping segments.')
-                seen_tasks.add(task)
-            records.append(record)
-    return records
 
 
 def make_request(questions, start, request_number):
@@ -74,7 +49,7 @@ def make_request(questions, start, request_number):
     return {
         'custom_id': f'task-{request_number % REQUESTS_PER_PART}',
         'method': 'POST', 'url': '/chat/completions',
-        'body': {'model': 'gpt-4o', 'messages': [
+        'body': {'model': config['deployment'], 'messages': [
             {'role': 'system', 'content': FINETUNE_GPT_SYSTEM},
             {'role': 'user', 'content': GPT_USER + '\n\n' + json.dumps(payload, ensure_ascii=True)},
         ]},
@@ -123,14 +98,7 @@ def prepare_records(dataset, records, output_dir, batch_root):
 
 def main():
     args = parse_args()
-    if args.input_files:
-        records = read_segments(args.input_files)
-    else:
-        records = run(args, args.object_dataset_name in SUPPLEMENT_DATASETS)
-        if args.begin_task_counter or args.begin_query_counter:
-            print('Resumed segment saved. Explicitly combine the previous and current KG result files')
-            print('using --input_files before generating Batch requests for the full dataset.')
-            return
+    records = run(args, args.object_dataset_name in SUPPLEMENT_DATASETS)
     prepare_records(args.object_dataset_name, records, args.output_dir, args.batch_root)
 
 

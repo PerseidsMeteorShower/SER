@@ -562,11 +562,11 @@ def resolve_project_path(path):
 
 
 def mapping_path(dataset, output_dir):
-    return Path(output_dir) / f'extracted27-train-combined-{dataset}.json'
+    return Path(output_dir) / f'pending-{dataset}.json'
 
 
 def request_prefix(dataset):
-    return f'extracted27-train-batch-combined-{dataset}-part'
+    return f'{dataset}-part'
 
 
 

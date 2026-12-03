@@ -6,7 +6,7 @@ import argparse
 from openai import OpenAI
 
 
-parser = argparse.ArgumentParser(description="Train model with given parameters.")
+parser = argparse.ArgumentParser(description="Download batches.")
 
 parser.add_argument('--file_path', type=str, default= 'batch-270-bioasq')
 global args
@@ -70,7 +70,7 @@ for batch_id in batch_id_list:
     if output_file_id:
         file_response = client.files.content(output_file_id)
         raw_responses = file_response.text.strip().split('\n')
-        results, tasks = [], []
+        results = []
         results_dict = {}
         for raw_response in raw_responses:
             try:
@@ -84,12 +84,8 @@ for batch_id in batch_id_list:
 
         results_dict = dict(sorted(results_dict.items(), key=lambda item: int(item[0].split('-')[1])))
         results = list(results_dict.values())
-        tasks = list(results_dict.keys())
 
-        with open(root_path + 'result/' + filename + '+tasks' + '.json', 'w', encoding='utf-8') as f:
-            json.dump(tasks, f, indent=2)
-
-        with open(root_path + 'result/' + filename + '+results' + '.json', 'w', encoding='utf-8') as f:
+        with open(root_path + 'result/' + Path(filename).stem + '-processed.json', 'w', encoding='utf-8') as f:
             json.dump(results, f, indent=2)
 
 
